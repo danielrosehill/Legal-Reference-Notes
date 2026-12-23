@@ -1,0 +1,9 @@
+{
+  "name": "legal-reference-notes",
+  "version": "1.0.0",
+  "description": "Plain-English legal reference notes with sources (Israeli consumer and tenancy law so far), and skills to look them up, research new ones, keep them current and contribute changes by pull request.",
+  "author": {"name": "Daniel Rosehill", "email": "public@danielrosehill.com", "url": "https://danielrosehill.com"},
+  "repository": "https://github.com/danielrosehill/Legal-Reference-Notes",
+  "license": "MIT",
+  "keywords": ["law", "legal", "consumer-rights", "tenancy", "israel", "reference"]
+}

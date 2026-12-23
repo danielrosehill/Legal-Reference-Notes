@@ -1,0 +1,13 @@
+{
+  "name": "legal-reference-notes",
+  "owner": {"name": "Daniel Rosehill", "email": "public@danielrosehill.com"},
+  "plugins": [
+    {
+      "name": "legal-reference-notes",
+      "source": "./",
+      "description": "Plain-English legal reference notes with sources, and skills to look them up, write, check and contribute them.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}
